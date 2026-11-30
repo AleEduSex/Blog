@@ -61,6 +61,7 @@ SEZIONI = [
    "pep-e-prep-hiv"
   ],
   "articoli": [
+   "hiv-come-si-trasmette-test-e-uu",
    "pulizia-intima-come-lavarsi-cosa-evitare",
    "sesso-orale-con-piacere-e-sicurezza",
    "come-mettere-il-preservativo",

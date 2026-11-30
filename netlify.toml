@@ -17,6 +17,12 @@
 
 # NUOVO REINDIRIZZAMENTO QUI
 [[redirects]]
+  from = "/blog/hiv-come-si-trasmette-test-e-uu"
+  to = "/blog/hiv-come-si-trasmette-test-e-uu.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/preliminari-perche-si-chiamano-cosi"
   to = "/blog/preliminari-perche-si-chiamano-cosi.html"
   status = 301
