@@ -60,6 +60,10 @@ online e a domicilio.
   sottolineare», «in conclusione», «esploriamo insieme», «viaggio»); colpevolizzare chi legge.
 - **Struttura tipica**: riconosci la situazione → perché succede → cosa non è → cosa si può
   fare (2-4 cose concrete) → quando chiedere aiuto e a chi → chiusura breve e calda.
+- **Niente «preliminari», niente «petting»**: baci, carezze, mani e bocca sono sesso vero e
+  proprio, non un «prima». Scrivi «sesso», oppure nomina quello che si fa. Eccezioni: quando si
+  parla della parola stessa, in una citazione o in un senso diverso (medico, «risultati
+  preliminari»).
 
 Se Alessio corregge il tono, la sua correzione vale più di questa guida: proponigli di
 aggiornarla qui.
