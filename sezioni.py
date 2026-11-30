@@ -24,6 +24,8 @@ SEZIONI = [
    "kink-cos-e-come-sperimentare"
   ],
   "articoli": [
+   "preliminari-perche-si-chiamano-cosi",
+   "attrazione-sessuale-cos-e",
    "mi-piace-una-persona-dello-stesso-sesso-cosa-fare",
    "clitoride-come-funziona-e-piacere",
    "punto-g-esiste-davvero-cosa-dice-la-ricerca",

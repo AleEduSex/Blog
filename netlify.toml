@@ -17,6 +17,18 @@
 
 # NUOVO REINDIRIZZAMENTO QUI
 [[redirects]]
+  from = "/blog/preliminari-perche-si-chiamano-cosi"
+  to = "/blog/preliminari-perche-si-chiamano-cosi.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/attrazione-sessuale-cos-e"
+  to = "/blog/attrazione-sessuale-cos-e.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/mi-piace-una-persona-dello-stesso-sesso-cosa-fare"
   to = "/blog/mi-piace-una-persona-dello-stesso-sesso-cosa-fare.html"
   status = 301
