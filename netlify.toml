@@ -17,6 +17,12 @@
 
 # NUOVO REINDIRIZZAMENTO QUI
 [[redirects]]
+  from = "/blog/erezione-ed-eiaculazione-precoce-cosa-puo-fare-il-partner"
+  to = "/blog/erezione-ed-eiaculazione-precoce-cosa-puo-fare-il-partner.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/hiv-come-si-trasmette-test-e-uu"
   to = "/blog/hiv-come-si-trasmette-test-e-uu.html"
   status = 301
