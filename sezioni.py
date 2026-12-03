@@ -130,6 +130,7 @@ SEZIONI = [
    "orgasmo-che-non-arriva-cause-e-cosa-fare"
   ],
   "articoli": [
+   "pene-non-va-in-erezione",
    "erezione-ed-eiaculazione-precoce-cosa-puo-fare-il-partner",
    "secchezza-vaginale-cause-e-cosa-fare",
    "dolore-durante-i-rapporti-cause-e-cosa-fare",
