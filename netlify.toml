@@ -17,6 +17,12 @@
 
 # NUOVO REINDIRIZZAMENTO QUI
 [[redirects]]
+  from = "/blog/menopausa-desiderio-cosa-cambia"
+  to = "/blog/menopausa-desiderio-cosa-cambia.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/pene-non-va-in-erezione"
   to = "/blog/pene-non-va-in-erezione.html"
   status = 301
