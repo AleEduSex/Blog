@@ -24,6 +24,7 @@ SEZIONI = [
    "kink-cos-e-come-sperimentare"
   ],
   "articoli": [
+   "fingere-orgasmo-perche-succede-come-smettere",
    "preliminari-perche-si-chiamano-cosi",
    "attrazione-sessuale-cos-e",
    "mi-piace-una-persona-dello-stesso-sesso-cosa-fare",

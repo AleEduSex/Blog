@@ -17,6 +17,12 @@
 
 # NUOVO REINDIRIZZAMENTO QUI
 [[redirects]]
+  from = "/blog/fingere-orgasmo-perche-succede-come-smettere"
+  to = "/blog/fingere-orgasmo-perche-succede-come-smettere.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/menopausa-desiderio-cosa-cambia"
   to = "/blog/menopausa-desiderio-cosa-cambia.html"
   status = 301
