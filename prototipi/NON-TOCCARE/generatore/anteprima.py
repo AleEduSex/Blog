@@ -291,13 +291,13 @@ BLOG = f'''<!-- ═══════ Dal blog: le frasi degli ultimi articoli, 
     </nav>
   </div>
 </section>'''
-PREZZO_SINGOLO = 60   # incontro singolo da 60 minuti (confermato il 16/11); 5 × 60 < 450, quindi il «Risparmi» non compare
+PREZZO_SINGOLO = 60   # incontro singolo da 60 minuti (confermato il 16/11); «Al cuore del problema» costa meno di 5 × 60, quindi compaiono prezzo barrato e «Risparmi»
 # percorsi: prima scegli per chi (da solo, in coppia, in gruppo), poi vedi solo quelli adatti; funziona anche senza JavaScript
 P = [
- ('al-cuore-del-problema', 'Al cuore del problema', '450&nbsp;€', 'solo coppia', 'Cinque incontri per capire dove si è bloccato qualcosa e cosa fare, con il metodo DEOPIARCA della Scuola di sessuologia di Torino.', 'Da solo o in coppia. 5 incontri da 60 minuti, ogni due settimane. Il prezzo è per tutto il percorso.', '58 s'),
- ('dialogo-positivo-sul-desiderio', 'Dialogo positivo sul desiderio', '240&nbsp;€', 'coppia gruppo solo', 'Per coppie con desideri diversi, che non riescono più a parlarne senza ferirsi.', 'In piccolo gruppo: 3 incontri da 90 minuti, gruppi di 4 coppie. 240 € a coppia, 300 € se partecipi senza partner.', '1 min 56'),
- ('laboratorio-del-piacere-consapevole', 'Laboratorio del piacere consapevole', '400&nbsp;€', 'coppia gruppo', 'Per coppie: corpo, desiderio, comunicazione, sex toys. Niente nudità né pratiche esplicite.', 'In piccolo gruppo: 4 incontri da 90 minuti, al massimo 3 coppie. Prezzo a coppia.', '2 min 16'),
- ('parliamo-di-sessualita-ai-figli', 'Parliamo di sessualità ai figli', '280&nbsp;€', 'gruppo', 'Per genitori con figli tra 4 e 18 anni: come rispondere alle domande, età per età.', 'In piccolo gruppo: 4 incontri da 90 minuti, al massimo 8 persone.', '1 min 46'),
+ ('al-cuore-del-problema', 'Al cuore del problema', '250&nbsp;€', 'solo coppia', 'Cinque incontri per capire dove si è bloccato qualcosa e cosa fare, con il metodo DEOPIARCA della Scuola di sessuologia di Torino.', 'Da solo o in coppia. 5 incontri da 60 minuti, ogni due settimane. Il prezzo è per tutto il percorso.', '58 s'),
+ ('dialogo-positivo-sul-desiderio', 'Dialogo positivo sul desiderio', '180&nbsp;€', 'coppia gruppo solo', 'Per coppie con desideri diversi, che non riescono più a parlarne senza ferirsi.', 'In piccolo gruppo: 3 incontri da 90 minuti, gruppi di 4 coppie. 180 € a coppia, 120 € se partecipi senza partner.', '1 min 56'),
+ ('laboratorio-del-piacere-consapevole', 'Laboratorio del piacere consapevole', '300&nbsp;€', 'coppia gruppo', 'Per coppie: corpo, desiderio, comunicazione, sex toys. Niente nudità né pratiche esplicite.', 'In piccolo gruppo: 4 incontri da 90 minuti, al massimo 3 coppie. Prezzo a coppia.', '2 min 16'),
+ ('parliamo-di-sessualita-ai-figli', 'Parliamo di sessualità ai figli', '120&nbsp;€', 'gruppo', 'Per genitori con figli tra 4 e 18 anni: come rispondere alle domande, età per età.', 'In piccolo gruppo: 4 incontri da 90 minuti, al massimo 8 persone. 120 € per un genitore da solo o per la coppia di genitori.', '1 min 46'),
 ]
 def risparmio(slug, prezzo):
     tot = int(re.sub(r'\D', '', prezzo))
