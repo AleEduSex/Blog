@@ -132,6 +132,7 @@ SEZIONI = [
    "orgasmo-che-non-arriva-cause-e-cosa-fare"
   ],
   "articoli": [
+   "prima-consulenza-in-sessuologia-cosa-succede",
    "menopausa-desiderio-cosa-cambia",
    "pene-non-va-in-erezione",
    "erezione-ed-eiaculazione-precoce-cosa-puo-fare-il-partner",

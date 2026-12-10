@@ -17,6 +17,12 @@
 
 # NUOVO REINDIRIZZAMENTO QUI
 [[redirects]]
+  from = "/blog/prima-consulenza-in-sessuologia-cosa-succede"
+  to = "/blog/prima-consulenza-in-sessuologia-cosa-succede.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/pep-pronto-soccorso-cosa-succede"
   to = "/blog/pep-pronto-soccorso-cosa-succede.html"
   status = 301
