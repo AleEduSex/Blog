@@ -65,7 +65,10 @@ done
 
 # 8. site/ si scrive solo con genera.sh: deve essere identico a quello che il generatore produce da sorgente/
 root=$(cd .. && pwd); tmp=$(mktemp -d)
-if python3 "$root/prototipi/NON-TOCCARE/generatore/anteprima.py" "$tmp/s" >/dev/null 2>&1; then
+# stessa scelta di Python di genera.sh (su Windows «python3» spesso non parte)
+PY=python3; "$PY" -c '' >/dev/null 2>&1 || PY=python
+export PYTHONUTF8=1
+if "$PY" "$root/prototipi/NON-TOCCARE/generatore/anteprima.py" "$tmp/s" >/dev/null 2>&1; then
   diff -rq "$tmp/s" . >/dev/null || fail "site/ non è aggiornato o è stato modificato a mano: esegui bash genera.sh"
 else
   fail "il generatore non parte: controlla sorgente/ e sezioni.py (ogni articolo deve stare in una sezione)"
