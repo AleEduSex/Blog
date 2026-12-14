@@ -17,6 +17,12 @@
 
 # NUOVO REINDIRIZZAMENTO QUI
 [[redirects]]
+  from = "/blog/parlare-di-sesso-ai-figli"
+  to = "/blog/parlare-di-sesso-ai-figli.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/prima-consulenza-in-sessuologia-cosa-succede"
   to = "/blog/prima-consulenza-in-sessuologia-cosa-succede.html"
   status = 301

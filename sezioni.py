@@ -101,6 +101,7 @@ SEZIONI = [
    "stealthing-preservativo-tolto-di-nascosto"
   ],
   "articoli": [
+   "parlare-di-sesso-ai-figli",
    "sexting-come-farlo-con-piacere-e-consapevolezza",
    "come-dire-di-no-senza-sentirsi-in-colpa",
    "parola-di-sicurezza-cos-e-come-usarla",
