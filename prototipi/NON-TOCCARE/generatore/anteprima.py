@@ -1794,6 +1794,23 @@ for f in OUT.rglob('*.html'):
     h = re.sub(r'<a class="wordmark" href="/">(aleedusex|AleEduSex)</a>', f'<a class="wordmark" href="/">{IMG}</a>', h)
     f.write_text(h)
 
+# privacy: le statistiche Umami (testi da far approvare ad Alessio)
+sost('legale.html', 'non usa cookie, non traccia nessuno.', 'non usa cookie, conta le visite senza sapere chi sei e non ti segue altrove.')
+sost('legale.html', '<p><strong>Dati che mi mandi tu.</strong>', '''<p><strong>Statistiche di visita.</strong> Per capire quali pagine vengono lette uso Umami, che non usa cookie. Registra la pagina visitata, il sito da cui arrivi, la zona geografica approssimativa, la lingua, il tipo di dispositivo e di browser, e se tocchi i pulsanti di WhatsApp, email o telefono. L'indirizzo IP viene usato solo sul momento per questi calcoli e non è salvato nelle statistiche; il fornitore può registrarlo nei registri tecnici di sicurezza. Non so chi sei. I dati restano 6 mesi. Base giuridica: legittimo interesse (art. 6, par. 1, lett. f GDPR); puoi opporti scrivendomi o bloccando lo script nel tuo browser.</p>
+        <p><strong>Dati che mi mandi tu.</strong>''')
+sost('legale.html', 'Il sito non usa strumenti di statistica, non traccia la navigazione e non fa profilazione.', 'Il sito non usa cookie, non ti segue su altri siti e non fa profilazione.')
+sost('legale.html', '<li><strong>Email e WhatsApp</strong>', '''<li><strong>Statistiche</strong> (Umami Software, Inc.): riceve i dati di visita descritti sopra, nella regione europea del servizio. Eventuali trasferimenti fuori dall'Unione europea avvengono con le garanzie degli artt. 44 e seguenti del GDPR.</li>
+          <li><strong>Email e WhatsApp</strong>''')
+
+# statistiche senza cookie (Umami) su tutte le pagine; conta anche i tocchi su WhatsApp, email e telefono
+UMAMI = '<script defer src="https://cloud.umami.is/script.js" data-website-id="2991a1e1-2f7e-47c7-acdb-48929c755529" data-domains="aleedusex.net"></script>'
+for f in OUT.rglob('*.html'):
+    h = f.read_text()
+    h = h.replace('</head>', UMAMI + '\n</head>', 1)
+    for inizio, evento in ((r'https://wa\.me/', 'whatsapp'), ('mailto:', 'email'), ('tel:', 'telefono')):
+        h = re.sub(rf'<a (?=[^>]*href="{inizio})', f'<a data-umami-event="{evento}" ', h)
+    f.write_text(h)
+
 # ── 9. solo per la prova ──
 if PROVA:
     STRISCIA = '<div style="background:#1A1A1A;color:#F0E7D5;font:15px/1.4 Georgia,serif;text-align:center;padding:9px 16px;position:relative;z-index:100">Versione di prova · il sito vero non è cambiato</div>'
