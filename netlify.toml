@@ -17,6 +17,12 @@
 
 # NUOVO REINDIRIZZAMENTO QUI
 [[redirects]]
+  from = "/blog/desiderio-diverso-nella-coppia-cosa-fare"
+  to = "/blog/desiderio-diverso-nella-coppia-cosa-fare.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/parlare-di-sesso-ai-figli"
   to = "/blog/parlare-di-sesso-ai-figli.html"
   status = 301
